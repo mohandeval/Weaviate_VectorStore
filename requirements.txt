@@ -1,0 +1,7 @@
+weaviate-client
+pandas
+requests
+tqdm
+python-dotenv
+cohere
+
